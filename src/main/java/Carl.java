@@ -1,3 +1,6 @@
+
+import javax.swing.JOptionPane;
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
@@ -25,21 +28,75 @@ public class Carl extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        jLabel1 = new javax.swing.JLabel();
+        jLabel2 = new javax.swing.JLabel();
+        jLabel3 = new javax.swing.JLabel();
+        jLabel4 = new javax.swing.JLabel();
+        txtfirst = new javax.swing.JTextField();
+        txtsecond = new javax.swing.JTextField();
+        txtthird = new javax.swing.JTextField();
+        txtfourth = new javax.swing.JTextField();
+        jButton1 = new javax.swing.JButton();
 
-        javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
-        getContentPane().setLayout(layout);
-        layout.setHorizontalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 400, Short.MAX_VALUE)
-        );
-        layout.setVerticalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 300, Short.MAX_VALUE)
-        );
+        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+
+        jLabel1.setText("1st quarter");
+        jLabel1.setName("1s quarter"); // NOI18N
+        getContentPane().add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 50, -1, 30));
+
+        jLabel2.setText("2nd quarter");
+        getContentPane().add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 90, -1, -1));
+
+        jLabel3.setText("3rd quarter");
+        getContentPane().add(jLabel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 120, -1, -1));
+
+        jLabel4.setText("4th quarter");
+        getContentPane().add(jLabel4, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 150, -1, -1));
+
+        txtfirst.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                txtfirstActionPerformed(evt);
+            }
+        });
+        getContentPane().add(txtfirst, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 60, 80, -1));
+        getContentPane().add(txtsecond, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 90, 80, -1));
+        getContentPane().add(txtthird, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 120, 80, -1));
+        getContentPane().add(txtfourth, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 150, 80, -1));
+
+        jButton1.setText("VERIFY");
+        jButton1.setName("VERIFY"); // NOI18N
+        jButton1.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jButton1ActionPerformed(evt);
+            }
+        });
+        getContentPane().add(jButton1, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 190, -1, -1));
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
+
+    private void txtfirstActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtfirstActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_txtfirstActionPerformed
+
+    private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
+      int first = Integer.parseInt(txtfirst.getText());
+      int second = Integer.parseInt(txtsecond.getText());
+      int third = Integer.parseInt(txtthird.getText());
+      int fourth = Integer.parseInt(txtfourth.getText());
+      
+      int sub = first + second + third + fourth; 
+      int sum = sub / 4;
+      
+      JOptionPane.showMessageDialog(null, "The average grade is" + sum, "Average Grade", JOptionPane.INFORMATION_MESSAGE);
+      
+      
+      
+
+
+
+    }//GEN-LAST:event_jButton1ActionPerformed
 
     /**
      * @param args the command line arguments
@@ -77,5 +134,14 @@ public class Carl extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton jButton1;
+    private javax.swing.JLabel jLabel1;
+    private javax.swing.JLabel jLabel2;
+    private javax.swing.JLabel jLabel3;
+    private javax.swing.JLabel jLabel4;
+    private javax.swing.JTextField txtfirst;
+    private javax.swing.JTextField txtfourth;
+    private javax.swing.JTextField txtsecond;
+    private javax.swing.JTextField txtthird;
     // End of variables declaration//GEN-END:variables
 }
