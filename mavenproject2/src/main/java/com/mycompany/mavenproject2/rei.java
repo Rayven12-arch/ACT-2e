@@ -18,6 +18,7 @@ public class rei {
     public static void main(String args[]) {
     Sytem.out.println(x: "Hotdog");
     System.out.priln(x: "25.00");
+        System.out.priln(x: "25.00");
     
     } 
 }
